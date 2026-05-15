@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: rgba(0,0,0,0);
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+.keyboard {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    background: rgba(20,20,20,0.75);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.key {
+    width: 80px;
+    height: 80px;
+    margin: 4px;
+
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    font-size: 28px;
+    transition: 0.05s;
+}
+
+.key span {
+    font-size: 12px;
+    opacity: 0.5;
+}
+
+.key.active {
+    transform: scale(0.95);
+    background: rgba(255,255,255,0.35);
+}
+
+.space {
+    width: 500px;
+    font-size: 20px;
+}
+
+.drag-handle {
+    text-align: center;
+    padding: 6px;
+    color: rgba(255, 255, 255, 0.829);
+    font-size: 14px;
+    cursor: grab;
+}
+
+.drag-handle:active {
+    cursor: grabbing;
+}
